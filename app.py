@@ -8,8 +8,8 @@ import streamlit as st
 
 # Support Streamlit Cloud secrets as environment variables
 try:
-    if "GROQ_API_KEY" not in os.environ and "GROQ_API_KEY" in st.secrets:
-        os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+    if "MISTRAL_API_KEY" not in os.environ and "MISTRAL_API_KEY" in st.secrets:
+        os.environ["MISTRAL_API_KEY"] = st.secrets["MISTRAL_API_KEY"]
 except Exception:
     pass
 

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+from functools import lru_cache
 from typing import List
 
 from dotenv import load_dotenv
@@ -11,7 +12,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_groq import ChatGroq
+from langchain_mistralai import ChatMistralAI
 
 load_dotenv()
 
@@ -21,12 +22,13 @@ load_dotenv()
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
 
+@lru_cache(maxsize=1)
 def get_embeddings() -> HuggingFaceEmbeddings:
     return HuggingFaceEmbeddings(model_name=EMBEDDING_MODEL)
 
 
 def get_llm():
-    return ChatGroq(model="llama-3.1-8b-instant", temperature=0.2)
+    return ChatMistralAI(model="mistral-small-latest", temperature=0.2)
 
 
 # ---------------------------------------------------------------------------
