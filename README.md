@@ -9,7 +9,7 @@ Users can choose how many chunks to retrieve (top-k) and the answer mode
 - LangChain (loaders, text splitters, chains)
 - FAISS vector store
 - HuggingFace sentence-transformers embeddings (all-MiniLM-L6-v2)
-- Mistral AI LLM (mistral-small-latest)
+- Groq LLM (qwen/qwen3-32b)
 - Streamlit UI
 
 ## Setup
@@ -20,13 +20,13 @@ Users can choose how many chunks to retrieve (top-k) and the answer mode
 pip install -r requirements.txt
 ```
 
-2. Create a `.env` file (see `.env.example`) with your Mistral API key:
+2. Create a `.env` file (see `.env.example`) with your Groq API key:
 
 ```bash
-MISTRAL_API_KEY=your_mistral_api_key_here
+GROQ_API_KEY=your_groq_api_key_here
 ```
 
-Get a free key at https://console.mistral.ai/api-keys/.
+Get a free key at https://console.groq.com/keys.
 
 ## Run
 

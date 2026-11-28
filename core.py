@@ -12,7 +12,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_mistralai import ChatMistralAI
+from langchain_groq import ChatGroq
 
 load_dotenv()
 
@@ -28,7 +28,7 @@ def get_embeddings() -> HuggingFaceEmbeddings:
 
 
 def get_llm():
-    return ChatMistralAI(model="mistral-small-latest", temperature=0.2)
+    return ChatGroq(model="qwen/qwen3.8-27b", temperature=0.2)
 
 
 # ---------------------------------------------------------------------------
