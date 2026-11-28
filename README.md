@@ -9,7 +9,7 @@ Users can choose how many chunks to retrieve (top-k) and the answer mode
 - LangChain (loaders, text splitters, chains)
 - FAISS vector store
 - HuggingFace sentence-transformers embeddings (all-MiniLM-L6-v2)
-- Groq LLM (qwen/qwen3-32b)
+- Groq LLM (qwen/qwen3.8-27b)
 - Streamlit UI
 
 ## Setup
